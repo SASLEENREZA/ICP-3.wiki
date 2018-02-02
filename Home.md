@@ -9,3 +9,5 @@ The ICP-3 deals with deals with creating an account in the Edamam's and Watson's
 
 ### 2) Code snippet for the nutional analysis 
 [](https://github.com/SASLEENREZA/ICP-3/blob/master/Screenshot%20(105).png)
+
+### output
